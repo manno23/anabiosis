@@ -12,3 +12,6 @@ Running record of rounds, decisions and dead branches.
 - Shell network policy blocked most cited hosts, so links were checked through the
   web tools for load-bearing claims only, not for all 200 or so URLs.
 - Waiting on the owner's steer before Round 2.
+- Owner approved the three Round 2 starting positions.
+- Round 2: design 3 (durable-step-first) is complete. Designs 1 and 2 stopped on a
+  usage limit before writing anything; to be resumed after 10:20 UTC.
