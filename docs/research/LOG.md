@@ -19,3 +19,5 @@ Running record of rounds, decisions and dead branches.
   Design 2 changed its starting position: it claims integrity and authority from
   the language boundary, not secrecy, because of Spectre.
 - Round 3 dispatched: one fresh reviewer per design.
+- Round 3 complete: reviews and `round3/DISPOSITIONS.md`. Waiting on the owner
+  before Round 4.
