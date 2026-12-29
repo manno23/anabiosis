@@ -15,3 +15,7 @@ Running record of rounds, decisions and dead branches.
 - Owner approved the three Round 2 starting positions.
 - Round 2: design 3 (durable-step-first) is complete. Designs 1 and 2 stopped on a
   usage limit before writing anything; to be resumed after 10:20 UTC.
+- Usage limit cleared early. Round 2 complete: designs 1, 2 and 3 in `round2/`.
+  Design 2 changed its starting position: it claims integrity and authority from
+  the language boundary, not secrecy, because of Spectre.
+- Round 3 dispatched: one fresh reviewer per design.
